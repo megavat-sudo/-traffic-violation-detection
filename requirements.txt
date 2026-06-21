@@ -1,0 +1,15 @@
+# Core CV + detection (CPU-friendly)
+ultralytics==8.3.0        # YOLO nano detection, auto-downloads weights
+opencv-python-headless    # image I/O, preprocessing, de-skew
+numpy<2.0                 # pinned for torch/opencv compat on py3.9
+Pillow
+
+# ANPR / OCR (CPU)
+easyocr                   # auto-downloads recognizer; works on CPU
+
+# Dashboard / demo
+streamlit                 # single-command web demo
+pandas                    # analytics tables
+
+# Utils
+pyyaml                    # config

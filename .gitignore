@@ -1,0 +1,22 @@
+# Python / env
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Generated / runtime
+evidence_store/
+outputs/
+*.zip
+
+# Large COCO base weights (auto-download on first run) — keep trained models/ in repo
+/yolov8n.pt
+/yolov8s.pt
+/yolov8m.pt
+
+# Large datasets (training data; reviewers use data/eval + data/videos samples)
+data/plate_yolo/
+data/helmet_demo/
+data/plate_demo/
+data/samples/*.jpg
+data/samples/*.png

@@ -1,0 +1,51 @@
+image_id,usable,pred,gt,plate,plate_readable,latency_ms,brightness,blur_var
+0787b0fa95f545a5,True,,Vehicle registration plate,,False,483.4,100.2,1633.3
+091c033b2a7df15b,True,,Vehicle registration plate,,False,338.6,97.8,408.2
+0e2b08b1b733add7,True,Bicycle,Bicycle,,False,349.0,126.1,85.7
+0f48108b3973c7ec,True,,Bicycle,,False,258.2,68.5,81.3
+12d3b6665f7e1cf6,True,,Vehicle registration plate,,False,383.4,138.0,443.4
+154bf3c92a7c6d27,True,Bicycle,Bicycle,,False,291.7,124.0,1053.1
+1669479168968bcc,True,Motorcycle,Motorcycle,,False,3344.5,121.9,1428.4
+16b672c8e743d0c7,True,Bicycle,Bicycle,,False,266.2,121.1,1246.4
+28931759ca82fc43,False,,Helmet,,False,3.2,93.4,34.1
+30b48137b6736c2a,True,,Vehicle registration plate,,False,480.7,108.4,953.2
+36d7b8b3cca3b0f5,True,,Vehicle registration plate,,False,304.2,128.9,1871.3
+398f45f7b5c5b346,True,,Vehicle registration plate,,False,365.5,104.5,521.2
+46b44fb37d4150f3,True,Motorcycle,Bicycle,,False,438.2,131.8,470.0
+47f64ed1eb46cbee,True,,Vehicle registration plate,,False,341.8,84.7,161.3
+4c9154ccd94191ff,True,Bicycle,Bicycle,,False,238.5,89.5,50.3
+4eeae0e2596613ce,True,Motorcycle,Motorcycle,,False,3581.4,111.2,1202.3
+5021041c726b6ee4,True,,Vehicle registration plate,,False,552.0,80.0,734.7
+534d5345916af701,True,,Vehicle registration plate,,False,465.2,115.8,307.1
+54bd93e5a4de808a,True,Vehicle registration plate,Vehicle registration plate,WA5HIN670,True,530.2,98.1,1323.5
+54d149d732cd530b,True,,Helmet,,False,465.5,118.0,907.2
+5581a1b7d2f0f2b4,True,,Vehicle registration plate,,False,489.7,123.2,172.1
+596ae223329bc3f6,True,,Motorcycle,,False,158.7,158.3,282.3
+5b42070d8cf3c59d,True,Motorcycle,Motorcycle,,False,4653.6,81.3,139.0
+5b66429a5324f077,True,,Vehicle registration plate,,False,545.4,111.7,84.3
+5df8816356fc2b29,True,,Vehicle registration plate,,False,226.5,119.6,286.7
+621b13e3804233d9,True,Motorcycle,Helmet|Motorcycle,,False,3882.8,109.2,1602.5
+65e957b219f0c516,True,Bicycle,Bicycle,,False,326.8,117.6,660.4
+6f6cbd9632bd1bd0,True,,Vehicle registration plate,,False,430.5,120.9,903.9
+70296bc4984ceeae,True,,Helmet,,False,178.3,112.1,191.1
+76e14d05ee8acb6d,True,,Vehicle registration plate,,False,365.8,111.8,790.7
+7aa46347c2dcd10f,True,,Vehicle registration plate,,False,399.4,55.5,1134.7
+8263c3e2f927ed31,True,,Helmet,,False,239.4,136.3,320.3
+9054c31d6bc3eaff,True,,Vehicle registration plate,,False,469.7,91.0,693.2
+9444156971086112,True,Bicycle,Bicycle,,False,346.4,109.9,3751.5
+af2c66a081355766,True,,Vehicle registration plate,,False,372.1,82.0,55.3
+b101900b26128253,True,,Vehicle registration plate,,False,3481.4,109.4,68.9
+b13cf173e57a3aba,True,,Helmet,,False,326.5,190.7,244.5
+bd106fcac4ce08d6,True,Motorcycle|Vehicle registration plate,Motorcycle,EZ4NE415,False,3773.0,87.7,1655.2
+c36e6a05850dc96f,True,Motorcycle,Helmet|Motorcycle,,False,2914.8,196.3,382.8
+c792c04f4ba33ad1,True,,Helmet,,False,266.1,201.9,385.0
+c93cbeec43b5a7b4,True,Vehicle registration plate,Vehicle registration plate,MA5HIN670,True,319.8,87.8,213.3
+cd6596ee44a1c584,True,,Vehicle registration plate,,False,376.6,102.1,630.9
+da1352ab6054a2e4,True,,Vehicle registration plate,,False,611.0,92.5,803.7
+db45c6c81e806332,True,,Helmet,,False,280.7,102.6,1221.7
+dcfe30782916a05b,True,Motorcycle,Helmet,,False,3632.9,96.5,315.7
+e1925cd0ae28fbd9,True,,Vehicle registration plate,,False,376.5,126.3,246.8
+ed7d99098d4af8e6,True,,Vehicle registration plate,,False,452.5,83.5,656.8
+f73b754cdb1ab677,True,,Vehicle registration plate,,False,425.1,47.7,571.9
+fb0bcef7e83656b0,True,,Vehicle registration plate,,False,350.7,101.4,949.3
+fd47ebd91b6f0403,True,,Vehicle registration plate,,False,358.8,143.2,331.3

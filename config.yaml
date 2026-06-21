@@ -1,0 +1,52 @@
+# ── Traffic Violation Detection — configuration ──────────────────────────────
+models:
+  detector: yolov8n.pt          # COCO pretrained, auto-downloads (person/motorcycle/car/...)
+  helmet: models/helmet.pt      # fine-tuned helmet model (add on Day 2); optional
+  plate: models/plate.pt        # optional dedicated plate detector; ANPR falls back to OCR-scan
+  seatbelt: models/seatbelt.pt  # fine-tuned windshield seatbelt model; optional -> routes to review
+
+# Confidence routing — the guardrail against wrongful challans
+routing:
+  auto_issue_threshold: 0.90    # only above this AND a "safe" type is auto-issued
+  detect_conf: 0.35             # min YOLO detection confidence
+  safe_for_auto_issue:          # violation types eligible for auto-issue
+    - triple_riding
+  # everything else (helmet, anpr-dependent, context violations) -> human review
+
+# Triple riding
+triple_riding:
+  min_riders: 3                 # >= 3 persons associated to one motorcycle
+  child_height_ratio: 0.55      # person shorter than this * bike-rider height -> "possible child" -> review
+
+# ANPR
+anpr:
+  plate_regex: '[A-Z]{2}[ -]?[0-9]{1,2}[ -]?[A-Z]{0,3}[ -]?[0-9]{3,4}'  # Indian format
+  min_char_conf: 0.45           # below -> "unreadable plate" -> review
+
+# Seatbelt (windshield band of each car; model-gated, fails safe to review)
+seatbelt:
+  enable: true
+  windshield_top_frac: 0.05     # windshield = this..bottom_frac of the car box height
+  windshield_bottom_frac: 0.45
+  min_brightness: 35.0          # darker windshield crop than this -> review, never guess
+
+# Traffic-signal state + red-light / stop-line (context violations, gated on a visible RED light)
+signal:
+  enable: true
+  min_lit: 0.02                 # min fraction of the light crop lit in a colour to read it
+  light_conf: 0.20             # low conf for traffic-light detection (they are small/distant)
+red_light:
+  enable: true
+  stop_line_frac: 0.55          # per-camera calibration: stop-line as fraction of frame height
+
+# Preprocessing / quality gate
+preprocess:
+  min_blur_var: 35.0            # Laplacian variance below this -> reject as too blurry
+  min_brightness: 25            # mean luma below this -> low-light enhance (CLAHE)
+  clahe_clip: 2.0
+
+privacy:
+  blur_bystander_faces: true    # DPDP Act 2023
+
+storage:
+  evidence_dir: evidence_store
